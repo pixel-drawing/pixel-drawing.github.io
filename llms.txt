@@ -1,0 +1,20 @@
+# Pixel Drawing
+
+> Free pixel art tools that run in the browser: a pixel art maker, an image to pixel art converter, an image pixelator and a printable grid maker. No sign-up. Pictures stay on the visitor's device.
+
+## Tools and guides
+
+- [Pixel Art Maker](https://pixel-drawing.github.io/): Free pixel art maker that runs in your browser. Pick a grid, tap the squares to draw, then save a PNG or a printable grid. No sign-up, works on phones.
+- [Image to Pixel Art Converter](https://pixel-drawing.github.io/image-to-pixel-art/): Turn any image into pixel art in your browser. Choose the size and number of colours, fix squares by hand, then save a PNG or a grid with numbers. Free.
+- [Pixelate Image](https://pixel-drawing.github.io/pixelate-image/): Pixelate an image online for free. Blur a whole photo into blocks, or mark only a face, a number plate or text. Runs in your browser with no upload.
+- [Pixel Art Grid Maker](https://pixel-drawing.github.io/pixel-art-grid/): Make a pixel art grid online. Draw on the grid, then save or print it with a number in every square and a colour key. Blank grid paper included. Free.
+- [Easy Pixel Art Ideas](https://pixel-drawing.github.io/pixel-art-ideas/): 24 easy pixel art ideas with free grids: heart, cat, star, rocket and more. Open any idea in the maker, change the colours, then save or print it.
+- [How to Make Pixel Art](https://pixel-drawing.github.io/how-to-make-pixel-art/): Learn how to make pixel art in 7 clear steps: pick a small grid, limit your colours, draw the outline, fill, shade, clean up and save at the right size.
+- [Pixel Art Generator for Minecraft](https://pixel-drawing.github.io/minecraft-pixel-art-generator/): Turn any image into Minecraft pixel art. Choose concrete, wool, terracotta or more, see every block on a grid and get a block count in stacks. Free.
+- [Pixel Art Maker for Tomodachi Life](https://pixel-drawing.github.io/tomodachi-life-pixel-art/): Turn a picture into a grid for Tomodachi Life: Living the Dream. It uses the 84 in-game colours and tells you the palette row and column for each one.
+
+## About
+
+- [About Pixel Drawing](https://pixel-drawing.github.io/about/): Pixel Drawing is a free, independent pixel art maker with no accounts and no ads. Read what the site does, how it is built and who made the parts it uses.
+- [Privacy](https://pixel-drawing.github.io/privacy/): Pixel Drawing has no accounts and no ads, and your pictures never leave your browser. This page explains the visitor statistics and cookies the site uses.
+- [Contact](https://pixel-drawing.github.io/contact/): Found a bug in the pixel art maker, or want a new tool, size or palette? This page explains how to reach Pixel Drawing and what to include in a report.
