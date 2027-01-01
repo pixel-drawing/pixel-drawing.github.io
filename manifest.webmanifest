@@ -4,8 +4,8 @@
  "description": "Free pixel art maker and image to pixel art converter.",
  "start_url": "/",
  "display": "standalone",
- "background_color": "#EEF1F7",
- "theme_color": "#14162B",
+ "background_color": "#F6F7F2",
+ "theme_color": "#17594A",
  "icons": [
   {
    "src": "/icon-192.png",

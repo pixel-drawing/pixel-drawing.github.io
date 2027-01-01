@@ -12,6 +12,8 @@
 - [How to Make Pixel Art](https://pixel-drawing.github.io/how-to-make-pixel-art/): Learn how to make pixel art in 7 clear steps: pick a small grid, limit your colours, draw the outline, fill, shade, clean up and save at the right size.
 - [Pixel Art Generator for Minecraft](https://pixel-drawing.github.io/minecraft-pixel-art-generator/): Turn any image into Minecraft pixel art. Choose concrete, wool, terracotta or more, see every block on a grid and get a block count in stacks. Free.
 - [Pixel Art Maker for Tomodachi Life](https://pixel-drawing.github.io/tomodachi-life-pixel-art/): Turn a picture into a grid for Tomodachi Life: Living the Dream. It uses the 84 in-game colours and tells you the palette row and column for each one.
+- [Pixel Art Palettes](https://pixel-drawing.github.io/pixel-art-palettes/): Five ready-made pixel art palettes with every hex code: PICO-8, Game Boy greens, CGA, greys and our own 32. Open any set in the free maker with one tap.
+- [Pixel Art Sizes](https://pixel-drawing.github.io/pixel-art-sizes/): Which pixel art size should you use? A plain guide to 8×8, 16×16, 32×32, 64×64 and 128×128 grids: what fits on each and how big the saved PNG will be.
 
 ## About
 

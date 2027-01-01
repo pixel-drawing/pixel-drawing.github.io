@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url><loc>https://pixel-drawing.github.io/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/home-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/image-to-pixel-art/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/convert-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/pixelate-image/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/pixelate-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/pixel-art-grid/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/grid-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/pixel-art-ideas/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/ideas-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/how-to-make-pixel-art/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/guide-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/minecraft-pixel-art-generator/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/mc-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/tomodachi-life-pixel-art/</loc><lastmod>2026-12-31</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/tomo-16x9.webp</image:loc></image:image></url>
-<url><loc>https://pixel-drawing.github.io/about/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://pixel-drawing.github.io/privacy/</loc><lastmod>2026-12-31</lastmod></url>
-<url><loc>https://pixel-drawing.github.io/contact/</loc><lastmod>2026-12-31</lastmod></url>
+<url><loc>https://pixel-drawing.github.io/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/home-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/image-to-pixel-art/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/convert-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/pixelate-image/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/pixelate-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/pixel-art-grid/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/grid-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/pixel-art-ideas/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/ideas-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/how-to-make-pixel-art/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/guide-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/minecraft-pixel-art-generator/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/mc-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/tomodachi-life-pixel-art/</loc><lastmod>2027-01-01</lastmod><image:image><image:loc>https://pixel-drawing.github.io/assets/img/tomo-16x9.webp</image:loc></image:image></url>
+<url><loc>https://pixel-drawing.github.io/pixel-art-palettes/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://pixel-drawing.github.io/pixel-art-sizes/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://pixel-drawing.github.io/about/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://pixel-drawing.github.io/privacy/</loc><lastmod>2027-01-01</lastmod></url>
+<url><loc>https://pixel-drawing.github.io/contact/</loc><lastmod>2027-01-01</lastmod></url>
 </urlset>
